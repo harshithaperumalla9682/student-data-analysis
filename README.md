@@ -2,6 +2,9 @@
 
 Python project that analyses a student dataset (395 students, 31 columns): loads and cleans the data, finds averages and maximums, checks for missing values, generates graphs, and summarises the findings.
 
+
+![All graphs](all_graphs.png)
+
 ## Files
 - `Student.csv` - raw dataset
 - `cleaned_student.csv` - cleaned dataset
